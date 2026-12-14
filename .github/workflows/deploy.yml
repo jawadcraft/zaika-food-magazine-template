@@ -35,10 +35,10 @@ jobs:
         env:
           VITE_BASE: /zaika-food-magazine/
 
-      - name: Add SPA fallback and disable Jekyll
-        run: |
-          cp dist/index.html dist/404.html
-          touch dist/.nojekyll
+      - name: Create static routes, SPA fallback and disable Jekyll
+        run: node scripts/generate-static-routes.mjs
+        env:
+          VITE_BASE: /zaika-food-magazine/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
