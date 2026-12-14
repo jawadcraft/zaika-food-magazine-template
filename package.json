@@ -1,0 +1,56 @@
+{
+  "name": "zaika-food-magazine",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A free, open-source Pakistani food magazine and restaurant website template built with React, TypeScript and Vite.",
+  "type": "module",
+  "homepage": "https://jawadiftikhar-dev.github.io/zaika-food-magazine/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jawadiftikhar-dev/zaika-food-magazine.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jawadiftikhar-dev/zaika-food-magazine/issues"
+  },
+  "author": "Jawad Iftikhar (https://www.jawadiftikhar.com)",
+  "license": "MIT",
+  "keywords": [
+    "free-website-template",
+    "food-magazine",
+    "restaurant-website",
+    "recipe-website",
+    "react-template",
+    "vite-template",
+    "typescript",
+    "pakistani-food",
+    "food-blog"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.2",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.93.0",
+    "react-router-dom": "^7.18.7",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}

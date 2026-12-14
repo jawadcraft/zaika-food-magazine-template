@@ -1,0 +1,154 @@
+# ZA’IKA — Free Pakistani Food Magazine Website Template
+
+A complete, open-source food magazine and restaurant website template built with **React 19,
+TypeScript and Vite**. ZA’IKA includes 67 recipes, 20 editorial stories, regional category pages,
+search, filters, a meal planner, a shopping list, saved recipes and a full responsive design
+system. No backend, no CMS subscription and no paid service required.
+
+[![Deploy to GitHub Pages](https://github.com/jawadiftikhar-dev/zaika-food-magazine/actions/workflows/deploy.yml/badge.svg)](https://github.com/jawadiftikhar-dev/zaika-food-magazine/actions/workflows/deploy.yml)
+[![MIT License](https://img.shields.io/badge/code-MIT-3B1F2E.svg)](LICENSE)
+[![React 19](https://img.shields.io/badge/React-19-3B1F2E.svg)](https://react.dev)
+[![Vite 8](https://img.shields.io/badge/Vite-8-E0A33B.svg)](https://vite.dev)
+
+**[Live demo](https://jawadiftikhar-dev.github.io/zaika-food-magazine/)** ·
+**[Download the ZIP](https://github.com/jawadiftikhar-dev/zaika-food-magazine/archive/refs/heads/main.zip)** ·
+**[View on GitHub](https://github.com/jawadiftikhar-dev/zaika-food-magazine)**
+
+![ZA’IKA homepage](docs/screenshots/home.webp)
+
+## Looking for a free restaurant or food website template?
+
+ZA’IKA is a finished frontend, not a one-page starter. You can download it, fork it, replace the
+brand and content, and use it for a restaurant, cafe, bakery, recipe blog, food magazine or
+portfolio. The code is MIT-licensed and free for personal and commercial projects.
+
+- **67 complete recipes** with ingredients, steps, tips, costs, scaling and print layouts
+- **20 food stories and guides** across culture, cooking, ingredients and kitchen technique
+- **17 categories** covering five Pakistani regions, biryani, curries, BBQ, street food and desserts
+- **Search and discovery**: instant browser search, filters, sorting, grid/list views and saved recipes
+- **Kitchen tools**: seven-day meal planner, merged shopping list, serving scaler, timer and unit converter
+- **Full design system**: tokens, Fraunces + Instrument Sans, dark mode, Urdu script, three megamenus
+- **Responsive and accessible**: 360px–1920px, keyboard-friendly, reduced-motion aware, AA contrast
+- **SEO foundation**: unique metadata, canonical URLs, Open Graph, Twitter cards, JSON-LD, sitemap,
+  robots.txt and a GitHub Pages SPA fallback
+- **116 unique photographs** included as demonstration assets
+
+## Screenshots
+
+| Desktop | Mobile |
+| --- | --- |
+| ![Desktop homepage](docs/screenshots/home.webp) | ![Mobile homepage](docs/screenshots/mobile.webp) |
+
+The free-template landing page:
+
+![Free website template page](docs/screenshots/template.webp)
+
+## Stack
+
+- React 19 + TypeScript + Vite 8
+- React Router DOM 7
+- Vanilla CSS with custom properties (no Tailwind, Bootstrap or UI framework)
+- Framer Motion for menus and overlays
+- Zustand with `localStorage` persistence
+- IndexedDB for kitchen notes and photos
+- React Hook Form + Zod
+- Lucide React
+- Fraunces, Instrument Sans and Noto Nastaliq Urdu
+
+## Quick start
+
+```bash
+git clone https://github.com/jawadiftikhar-dev/zaika-food-magazine.git
+cd zaika-food-magazine
+npm install
+npm run dev
+```
+
+Open `http://127.0.0.1:5173`.
+
+```bash
+npm run build     # typecheck + production build
+npm run preview   # preview the production build
+```
+
+## Deploy to GitHub Pages
+
+The repository includes `.github/workflows/deploy.yml`. It builds the site and publishes `dist/`
+to GitHub Pages on every push to `main`, including a `404.html` fallback for client-side routes.
+
+1. Fork this repository, or create your own repository from the code.
+2. In **Settings → Pages**, choose **GitHub Actions** as the source.
+3. If your repository is not named `zaika-food-magazine`, update `VITE_BASE` in
+   `.github/workflows/deploy.yml` to `/<your-repository-name>/`.
+4. Push to `main`. The workflow publishes the site at
+   `https://<your-username>.github.io/<your-repository-name>/`.
+
+For another static host, build with `VITE_BASE=/` and add a catch-all rewrite to `index.html`.
+
+## Customise it
+
+- **Brand and palette:** `src/styles/tokens.css`
+- **Typography:** `index.html` (Google Fonts) and `src/styles/tokens.css`
+- **Homepage sections:** `src/pages/home/HomePage.tsx` and `src/styles/pages-home.css`
+- **Navigation and megamenus:** `src/components/layout/Header.tsx`
+- **Content:** `src/data/recipes/`, `src/data/articles-*.ts`, `src/data/authors.ts`
+- **Images:** `public/assets/images/` and `src/lib/media.ts`
+- **SEO:** `src/hooks/usePageMeta.ts`, `src/lib/seo.ts`, `index.html`, `public/sitemap.xml`
+- **Deployment base path:** `VITE_BASE` in the GitHub Actions workflow
+
+Replace the ZA’IKA name, editorial copy, recipes and photography before launching your own
+publication. The included content is a demonstration.
+
+## License
+
+The **application source code is MIT-licensed** — see [LICENSE](LICENSE). You can use it in
+personal and commercial projects, modify it and deploy it.
+
+The **ZA’IKA name, wordmark, editorial text, recipes, article copy and all photographs** are
+demonstration assets owned by Jawad Iftikhar and are **not** covered by the MIT licence. Replace
+them with your own brand, content and licensed imagery before publishing. If you want to license
+the visuals or commission a custom build, get in touch.
+
+## Hire the developer
+
+I’m **Jawad Iftikhar**, the designer and developer behind ZA’IKA. I build premium websites with
+custom design systems, real integrations, SEO and careful frontend engineering. If you want this
+template adapted for your brand, connected to your tools, or a completely new website designed
+and built from scratch, I’m available for freelance work.
+
+- **Hire me / contact:** [jawadiftikhar.com#contact](https://www.jawadiftikhar.com#contact)
+- **Email:** [hello@jawadiftikhar.com](mailto:hello@jawadiftikhar.com)
+- **WhatsApp:** [+92 307 6987496](https://wa.me/923076987496)
+- **All projects:** [jawadiftikhar.com/projects](https://www.jawadiftikhar.com/projects)
+
+Whether you need a full custom website, a premium redesign, integrations, performance work or a
+complete build from a Figma file, send a message with a short brief and timeline.
+
+## Project structure
+
+```
+src/
+  components/     shared layout, recipe, editorial and navigation components
+  data/           recipes, articles, authors, categories, collections, legal content
+  hooks/          page metadata and scroll behaviour
+  lib/            media registry, search, SEO helpers, formatting
+  pages/          every route, including the free-template landing page
+  store/          persisted app state
+  styles/         design tokens, shared components and page styles
+public/
+  assets/images/  116 unique photographs used by the demo
+  sitemap.xml
+  robots.txt
+.github/
+  workflows/deploy.yml
+```
+
+## Credits
+
+Design and development by [Jawad Iftikhar](https://www.jawadiftikhar.com). Built with React,
+Vite, Framer Motion, Lucide, Zustand, React Hook Form and Zod. Fonts are licensed under the SIL
+Open Font License; Lucide is ISC-licensed.
+
+The recipes, contributors and editorial content in this repository are a demonstration
+publication. Ratings, nutrition figures and PKR costs are illustrative estimates, not laboratory
+or market data.

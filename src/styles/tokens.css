@@ -1,0 +1,172 @@
+/* ZA'IKA design tokens
+   Direction: "Saffron & Ink" — a contemporary Pakistani food atlas.
+   Warm parchment, deep plum ink, saffron and pomegranate, arch-cropped
+   photography, route-line details and a serif voice. No cool greys, no lime,
+   no soft floating-card gallery: this is a printed journal reimagined. */
+
+:root {
+  /* Brand palette */
+  --cream: #fff8ec;
+  --warm-white: #fffdf7;
+  --forest: #3b1f2e;
+  --olive: #6f7550;
+  --terracotta: #c15b45;
+  --brown: #754734;
+  --beige: #e6d4bf;
+  --charcoal: #241720;
+  --muted-grey: #7a6470;
+
+  /* Saffron & Ink */
+  --plum: #3b1f2e;
+  --plum-deep: #23101b;
+  --saffron: #e0a33b;
+  --saffron-soft: #f4d9a6;
+  --pomegranate: #a93445;
+  --pomegranate-deep: #7f2434;
+  --pistachio: #dde4c9;
+  --clay: #c99477;
+
+  /* Aliases used by shared components */
+  --leaf: var(--saffron);
+  --leaf-deep: var(--pomegranate);
+  --lime: #e9b45a;
+  --lime-soft: #f5d9a4;
+  --sage: #dde4c9;
+  --sage-deep: #ccd6b4;
+
+  /* Surfaces - light */
+  --bg: #f2e7d8;
+  --surface: #fff8ec;
+  --surface-2: #eadccb;
+  --surface-3: #dcc7b2;
+  --ink: #241720;
+  --ink-2: #5e4a53;
+  --ink-3: #6e5966;
+  --brand: #3b1f2e;
+  --brand-2: #c58a2e;
+  --accent: #a93445;
+  --accent-2: #8c5238;
+  --line: rgba(36, 23, 32, 0.16);
+  --line-soft: rgba(36, 23, 32, 0.08);
+  --line-strong: #241720;
+  --on-brand: #fff8ec;
+  --inverse-bg: #3b1f2e;
+  --inverse-ink: #fff8ec;
+  --action-bg: #3b1f2e;
+  --action-ink: #fff8ec;
+  --cta-bg: #a93445;
+  --cta-ink: #fff8ec;
+  --focus: #a93445;
+  --selection-bg: #e0a33b;
+  --selection-ink: #241720;
+  --rating: #a86e1e;
+  --success: #3f6b4a;
+  --danger: #9b2c35;
+
+  /* Type */
+  --font-display: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Instrument Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+  --font-urdu: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+
+  --text-xs: 0.6875rem;
+  --text-sm: 0.8125rem;
+  --text-md: 0.9375rem;
+  --text-base: clamp(1rem, 0.96rem + 0.18vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+  --text-xl: clamp(1.375rem, 1.2rem + 0.8vw, 1.875rem);
+  --text-2xl: clamp(1.9rem, 1.4rem + 1.75vw, 3.1rem);
+  --text-3xl: clamp(2.4rem, 1.7rem + 3vw, 4.4rem);
+  --display: clamp(3.2rem, 1.8rem + 5vw, 6.4rem);
+  --display-sm: clamp(2.15rem, 1.55rem + 2.4vw, 3.8rem);
+
+  /* Space - 4px rhythm */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.25rem;
+  --s-6: 1.5rem;
+  --s-8: 2rem;
+  --s-10: 2.5rem;
+  --s-12: 3rem;
+  --s-16: 4rem;
+  --s-20: 5rem;
+  --s-24: 6rem;
+  --section: clamp(3.25rem, 6vw, 7rem);
+  --gutter: clamp(1rem, 3.2vw, 2.75rem);
+  --container: 1360px;
+  --container-narrow: 1080px;
+  --measure: 68ch;
+
+  /* Form */
+  --r-xs: 3px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 18px;
+  --r-panel: 22px;
+  --r-arch: 200px;
+  --r-pill: 999px;
+  --border: 1px solid var(--line);
+  --border-strong: 1px solid var(--line-strong);
+  --shadow-1: 0 1px 0 rgba(36, 23, 32, 0.04), 0 20px 42px -38px rgba(36, 23, 32, 0.45);
+  --shadow-2: 0 2px 6px rgba(36, 23, 32, 0.06), 0 40px 80px -56px rgba(36, 23, 32, 0.5);
+  --shadow-card: 0 1px 0 rgba(36, 23, 32, 0.04), 0 18px 36px -34px rgba(36, 23, 32, 0.4);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-1: 160ms;
+  --dur-2: 240ms;
+  --dur-3: 360ms;
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #140b10;
+  --surface: #1e1118;
+  --surface-2: #2a1a22;
+  --surface-3: #3a2530;
+  --ink: #f7ece0;
+  --ink-2: #d0bfb7;
+  --ink-3: #af979f;
+  --brand: #e9b45a;
+  --brand-2: #e9b45a;
+  --accent: #e9b45a;
+  --accent-2: #e9a78f;
+  --leaf: #e0a33b;
+  --leaf-deep: #f0c169;
+  --lime: #e0a33b;
+  --lime-soft: #3a2911;
+  --sage: #21151d;
+  --sage-deep: #2c1d26;
+  --pistachio: #2a3422;
+  --pomegranate: #b94658;
+  --pomegranate-deep: #70222f;
+  --clay: #d8a487;
+  --saffron: #e9b45a;
+  --saffron-soft: #3a2911;
+  --plum: #23101b;
+  --plum-deep: #0f070b;
+  --line: rgba(247, 236, 224, 0.16);
+  --line-soft: rgba(247, 236, 224, 0.08);
+  --line-strong: #f7ece0;
+  --on-brand: #140b10;
+  --inverse-bg: #2a0f1b;
+  --inverse-ink: #f7ece0;
+  --action-bg: #f6e4c1;
+  --action-ink: #241720;
+  --cta-bg: #e0a33b;
+  --cta-ink: #241720;
+  --focus: #e9b45a;
+  --selection-bg: #e0a33b;
+  --selection-ink: #241720;
+  --rating: #e0b063;
+  --success: #9cc4a1;
+  --danger: #ef9298;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 18px 40px -32px rgba(0, 0, 0, 0.8);
+  --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.35), 0 30px 70px -40px rgba(0, 0, 0, 0.9);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 20px 40px -36px rgba(0, 0, 0, 0.8);
+  color-scheme: dark;
+}

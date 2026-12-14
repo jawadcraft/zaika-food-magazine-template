@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-PK">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F2E7D8" />
+    <title>ZA'IKA — Pakistani Food Magazine & Free Website Template</title>
+    <meta
+      name="description"
+      content="A free, open-source Pakistani food magazine and restaurant website template built with React, TypeScript and Vite. Explore 67 complete recipes, 20 stories, a meal planner, shopping list, search and a full design system."
+    />
+    <meta
+      name="keywords"
+      content="free website template, free food magazine template, free restaurant website template, react restaurant template, open source recipe website, free recipe blog template, Vite React template, Pakistani food website template, download website template"
+    />
+    <meta name="author" content="Jawad Iftikhar" />
+    <meta name="application-name" content="ZA'IKA" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://jawadiftikhar-dev.github.io/zaika-food-magazine/" />
+    <meta property="og:site_name" content="ZA'IKA" />
+    <meta property="og:title" content="ZA'IKA — Pakistani Food Magazine & Free Website Template" />
+    <meta
+      property="og:description"
+      content="Download ZA'IKA free: a complete React + TypeScript food magazine template with 67 recipes, stories, search, meal planner, shopping list and a full design system."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jawadiftikhar-dev.github.io/zaika-food-magazine/" />
+    <meta property="og:image" content="%BASE_URL%assets/images/categories/pakistani-food.webp" />
+    <meta property="og:image:alt" content="A Pakistani table set with biryani, karahi, naan and chutneys." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ZA'IKA — Pakistani Food Magazine & Free Website Template" />
+    <meta
+      name="twitter:description"
+      content="A free, open-source Pakistani food magazine and restaurant website template built with React, TypeScript and Vite."
+    />
+    <meta name="twitter:image" content="%BASE_URL%assets/images/categories/pakistani-food.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Instrument+Sans:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('zaika-app');
+          var theme = stored ? JSON.parse(stored).state.theme : null;
+          if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <h1>ZA'IKA — Pakistani Food Magazine & Free Website Template</h1>
+      <p>
+        ZA'IKA is a free, open-source Pakistani food magazine and restaurant website template built with React,
+        TypeScript and Vite. It includes 67 recipes, 20 stories, a meal planner, shopping list, search and a complete
+        design system.
+      </p>
+      <p><a href="https://github.com/jawadiftikhar-dev/zaika-food-magazine">Download the code on GitHub</a>.</p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
