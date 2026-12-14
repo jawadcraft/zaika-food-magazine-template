@@ -100,8 +100,29 @@ For another static host, build with `VITE_BASE=/`, run
 - **SEO:** `src/hooks/usePageMeta.ts`, `src/lib/seo.ts`, `index.html`, `public/sitemap.xml`
 - **Deployment base path:** `VITE_BASE` in the GitHub Actions workflow
 
+If you fork the project, update the GitHub owner/repository constants in `src/lib/site.ts`, the
+canonical and Open Graph URLs in `index.html`, the URLs in `public/sitemap.xml` and
+`public/robots.txt`, and `VITE_BASE` in the workflow.
+
 Replace the ZA’IKA name, editorial copy, recipes and photography before launching your own
 publication. The included content is a demonstration.
+
+## SEO after launch
+
+The template ships with unique page metadata, canonical URLs, Open Graph and Twitter tags,
+Recipe/Article/FAQ/SoftwareSourceCode JSON-LD, a sitemap, robots.txt and static route entries so
+deep links return a 200 response on GitHub Pages.
+
+Ranking still depends on your content and authority. After deploying:
+
+1. Verify the site in **Google Search Console** and **Bing Webmaster Tools**.
+2. Submit `https://your-domain.example/sitemap.xml`.
+3. Replace the demo title, description, social image and organisation details with your own.
+4. Publish genuinely useful pages: recipes, guides, menus and original photography.
+5. Earn links from directories, local business profiles, food communities and publications.
+
+No tool can guarantee a position in search results; these are the technical foundations and a
+sound content structure to build on.
 
 ## License
 

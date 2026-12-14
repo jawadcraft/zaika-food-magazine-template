@@ -157,7 +157,7 @@ export function FreeTemplatePage() {
 
       <PageHero
         eyebrow="Free download · Open source"
-        title="A food magazine website, ready to make yours."
+        title="A free food magazine website, ready to make yours."
         description="ZA’IKA is a complete React + TypeScript food publication template: recipes, stories, categories, search, a meal planner, a shopping list and a full design system. Download the code, fork it, replace the content and launch your own site. No backend, no subscriptions, no licence fee for the code."
         tone="compact"
       >
