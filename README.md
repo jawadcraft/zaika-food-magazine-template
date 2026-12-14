@@ -146,8 +146,9 @@ public/
 ## Credits
 
 Design and development by [Jawad Iftikhar](https://www.jawadiftikhar.com). Built with React,
-Vite, Framer Motion, Lucide, Zustand, React Hook Form and Zod. Fonts are licensed under the SIL
-Open Font License; Lucide is ISC-licensed.
+Vite, Framer Motion, Lucide, Zustand, React Hook Form and Zod. The fonts are self-hosted and
+licensed under the SIL Open Font License — see [FONT-LICENSES.md](FONT-LICENSES.md). Lucide is
+ISC-licensed.
 
 The recipes, contributors and editorial content in this repository are a demonstration
 publication. Ratings, nutrition figures and PKR costs are illustrative estimates, not laboratory

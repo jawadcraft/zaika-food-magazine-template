@@ -41,7 +41,7 @@ export const legalPages: LegalPageData[] = [
       {
         heading: 'Third-party requests',
         paragraphs: [
-          'The site loads typefaces from Google Fonts. That request is made to Google\'s servers, which may receive your IP address and browser details under their own privacy policy. Nothing else is loaded from a third party. If you prefer, the fonts can be self-hosted, and the site works without them.',
+          'The site self-hosts its typefaces. No fonts, scripts, analytics or tracking pixels are loaded from a third-party server. Links to external sites are opened only when you choose them, and those sites have their own policies.',
         ],
       },
       {
@@ -117,7 +117,7 @@ export const legalPages: LegalPageData[] = [
       {
         heading: 'Cookies',
         paragraphs: [
-          'None. The site does not set HTTP cookies of its own. Third-party font requests from Google Fonts do not set a ZA\'IKA cookie, though Google\'s own policies may apply to that request.',
+          'None. The site does not set HTTP cookies of its own. Fonts and scripts are served from this same deployment; no third-party font request is made.',
         ],
       },
       {
