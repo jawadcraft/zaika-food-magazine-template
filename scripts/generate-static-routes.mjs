@@ -24,9 +24,9 @@ for (const url of urls) {
   if (base && pathname.startsWith(base)) pathname = pathname.slice(base.length);
   const route = pathname.replace(/^\/+|\/+$/g, '');
   if (!route) continue;
-  const target = path.join(dist, route);
-  fs.mkdirSync(target, { recursive: true });
-  fs.writeFileSync(path.join(target, 'index.html'), fs.readFileSync(indexFile));
+  const target = path.join(dist, `${route}.html`);
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  fs.writeFileSync(target, fs.readFileSync(indexFile));
 }
 
 fs.copyFileSync(indexFile, path.join(dist, '404.html'));

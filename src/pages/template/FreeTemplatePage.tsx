@@ -103,7 +103,7 @@ export function FreeTemplatePage() {
         name: 'ZA’IKA — Free Pakistani Food Magazine Website Template',
         description:
           'A free open-source food magazine and restaurant website template built with React, TypeScript and Vite. Includes 67 recipes, 20 stories, search, filters, meal planner and shopping list.',
-        url: `${SITE_URL}free-website-template/`,
+        url: `${SITE_URL}free-website-template`,
         codeRepository: GITHUB_URL,
         license: 'https://opensource.org/licenses/MIT',
         programmingLanguage: ['TypeScript', 'CSS', 'HTML'],

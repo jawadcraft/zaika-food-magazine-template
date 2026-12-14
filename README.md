@@ -73,10 +73,10 @@ npm run preview   # preview the production build
 
 ## Deploy to GitHub Pages
 
-The repository includes `.github/workflows/deploy.yml`. It builds the site, generates real
-`index.html` entries for every sitemap URL, adds a `404.html` fallback for client-side routes, and
-publishes `dist/` to GitHub Pages on every push to `main`. Generating the route entries means
-direct links return a 200 status instead of a GitHub Pages 404.
+The repository includes `.github/workflows/deploy.yml`. It builds the site, generates static route
+entries for every sitemap URL, adds a `404.html` fallback for unknown client-side routes, and
+publishes `dist/` to GitHub Pages on every push to `main`. The route entries make direct links
+return a 200 status instead of a GitHub Pages 404.
 
 1. Fork this repository, or create your own repository from the code.
 2. In **Settings → Pages**, choose **GitHub Actions** as the source.
