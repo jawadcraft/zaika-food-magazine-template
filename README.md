@@ -109,9 +109,10 @@ The **application source code is MIT-licensed** — see [LICENSE](LICENSE). You 
 personal and commercial projects, modify it and deploy it.
 
 The **ZA’IKA name, wordmark, editorial text, recipes, article copy and all photographs** are
-demonstration assets owned by Jawad Iftikhar and are **not** covered by the MIT licence. Replace
-them with your own brand, content and licensed imagery before publishing. If you want to license
-the visuals or commission a custom build, get in touch.
+demonstration assets owned by Jawad Iftikhar and are **not** covered by the MIT licence — see
+[ASSETS-LICENSE.md](ASSETS-LICENSE.md). Replace them with your own brand, content and licensed
+imagery before publishing. If you want to license the visuals or commission a custom build, get in
+touch.
 
 ## Hire the developer
 
