@@ -30,15 +30,15 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build for the repository path
+      - name: Build for the custom-domain root
         run: npm run build
         env:
-          VITE_BASE: /zaika-food-magazine/
+          VITE_BASE: /
 
       - name: Create static routes, SPA fallback and disable Jekyll
         run: node scripts/generate-static-routes.mjs
         env:
-          VITE_BASE: /zaika-food-magazine/
+          VITE_BASE: /
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5

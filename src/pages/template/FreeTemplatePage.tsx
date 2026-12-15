@@ -86,7 +86,7 @@ const faqs = [
   },
   {
     q: 'Does it work on GitHub Pages?',
-    a: 'Yes. The repository includes a GitHub Actions workflow that builds and deploys the site to GitHub Pages, including a 404 fallback for client-side routes. Set VITE_BASE to your repository path when you fork it.',
+    a: 'Yes. The repository includes a GitHub Actions workflow that builds and deploys the site to GitHub Pages, including a 404 fallback for client-side routes. If you publish at a project URL instead of a custom domain, set VITE_BASE to your repository path.',
   },
   {
     q: 'Can you customise it for me?',
@@ -293,7 +293,7 @@ export function FreeTemplatePage() {
           <pre className="template-code" aria-label="Installation commands">
             <code>
               git clone {GITHUB_URL}.git{'\n'}
-              cd zaika-food-magazine{'\n'}
+              cd zaika-food-magazine-template{'\n'}
               npm install{'\n'}
               npm run dev
             </code>

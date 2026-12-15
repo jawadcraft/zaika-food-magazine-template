@@ -1,5 +1,6 @@
 import type { Article, Author, Recipe } from '../types';
 import { formatQuantity, isoDuration } from './format';
+import { GITHUB_URL } from './site';
 
 const origin = () => (typeof window === 'undefined' ? '' : window.location.origin);
 const basePath = () => (typeof import.meta === 'undefined' ? '' : import.meta.env.BASE_URL.replace(/\/$/, ''));
@@ -91,7 +92,7 @@ export function organisationJsonLd(): Record<string, unknown> {
     description: 'A premium Pakistani food and recipe magazine, also published as a free open-source website template.',
     url: routeAbsolute('/'),
     logo: routeAbsolute('/favicon.svg'),
-    sameAs: ['https://github.com/jawadiftikhar-dev/zaika-food-magazine'],
+    sameAs: [GITHUB_URL],
     address: { '@type': 'PostalAddress', addressLocality: 'Lahore', addressCountry: 'PK' },
   };
 }
