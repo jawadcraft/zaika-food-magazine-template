@@ -1,5 +1,8 @@
 # ZA’IKA — Free Pakistani Food Magazine Website Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/zaika-food-magazine-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/zaika-food-magazine-template).
+
 A complete, open-source food magazine and restaurant website template built with **React 19,
 TypeScript and Vite**. ZA’IKA includes 67 recipes, 20 editorial stories, regional category pages,
 search, filters, a meal planner, a shopping list, saved recipes and a full responsive design
@@ -11,7 +14,7 @@ system. No backend, no CMS subscription and no paid service required.
 [![Vite 8](https://img.shields.io/badge/Vite-8-E0A33B.svg)](https://vite.dev)
 
 **[Live demo](https://zaika.jawadiftikhar.com/)** ·
-**[Download the ZIP](https://github.com/jawadcraft/zaika-food-magazine-template/archive/refs/heads/main.zip)** ·
+**[Download the ZIP](https://github.com/jawadcraft/zaika-food-magazine-template)** ·
 **[View on GitHub](https://github.com/jawadcraft/zaika-food-magazine-template)**
 
 ![ZA’IKA homepage](docs/screenshots/home.webp)
@@ -189,3 +192,11 @@ ISC-licensed.
 The recipes, contributors and editorial content in this repository are a demonstration
 publication. Ratings, nutrition figures and PKR costs are illustrative estimates, not laboratory
 or market data.
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of ZA'IKA and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.

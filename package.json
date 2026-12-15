@@ -33,7 +33,8 @@
     "build": "tsc -b && vite build",
     "generate:routes": "node scripts/generate-static-routes.mjs",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "qa": "node scripts/qa.mjs"
   },
   "dependencies": {
     "framer-motion": "^15.0.2",
