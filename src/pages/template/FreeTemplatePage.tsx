@@ -163,7 +163,7 @@ export function FreeTemplatePage() {
       >
         <div className="template-actions">
           <a className="button button--solid" href={GITHUB_DOWNLOAD_URL} target="_blank" rel="noopener noreferrer">
-            Download the code <Download size={15} aria-hidden="true" />
+            View source code <Download size={15} aria-hidden="true" />
           </a>
           <a className="button button--outline" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
             View on GitHub <GitBranch size={15} aria-hidden="true" />
@@ -390,7 +390,7 @@ export function FreeTemplatePage() {
         <div className="template-cta">
           <p>Ready to make it yours?</p>
           <a className="button button--solid" href={GITHUB_DOWNLOAD_URL} target="_blank" rel="noopener noreferrer">
-            Download ZA’IKA free <Download size={15} aria-hidden="true" />
+            View ZA’IKA source <Download size={15} aria-hidden="true" />
           </a>
         </div>
       </section>
