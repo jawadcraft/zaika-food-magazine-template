@@ -1,5 +1,5 @@
 /** Public project and contact details used by the template landing page and schema. */
-export const GITHUB_OWNER = 'jawadiftikhar-dev';
+export const GITHUB_OWNER = 'jawadcraft';
 export const GITHUB_REPO = 'zaika-food-magazine-template';
 export const GITHUB_URL = `https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}`;
 export const GITHUB_DOWNLOAD_URL = `${GITHUB_URL}/archive/refs/heads/main.zip`;

@@ -206,7 +206,7 @@ export const legalPages: LegalPageData[] = [
       {
         heading: 'Application code',
         paragraphs: [
-          'The application source code is open source under the MIT License. You may download, fork, modify and use the code in personal or commercial projects. The repository is at github.com/jawadiftikhar-dev/zaika-food-magazine-template.',
+          'The application source code is open source under the MIT License. You may download, fork, modify and use the code in personal or commercial projects. The repository is at github.com/jawadcraft/zaika-food-magazine-template.',
           'The MIT licence covers the code only. The ZA\'IKA name, wordmark, editorial text, recipes, article copy and photography are not covered and remain the property of Jawad Iftikhar. Replace them with your own brand, content and licensed imagery before launching your own site.',
         ],
       },

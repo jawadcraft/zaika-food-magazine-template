@@ -5,14 +5,14 @@ TypeScript and Vite**. ZA’IKA includes 67 recipes, 20 editorial stories, regio
 search, filters, a meal planner, a shopping list, saved recipes and a full responsive design
 system. No backend, no CMS subscription and no paid service required.
 
-[![Deploy to GitHub Pages](https://github.com/jawadiftikhar-dev/zaika-food-magazine-template/actions/workflows/deploy.yml/badge.svg)](https://github.com/jawadiftikhar-dev/zaika-food-magazine-template/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/jawadcraft/zaika-food-magazine-template/actions/workflows/deploy.yml/badge.svg)](https://github.com/jawadcraft/zaika-food-magazine-template/actions/workflows/deploy.yml)
 [![MIT License](https://img.shields.io/badge/code-MIT-3B1F2E.svg)](LICENSE)
 [![React 19](https://img.shields.io/badge/React-19-3B1F2E.svg)](https://react.dev)
 [![Vite 8](https://img.shields.io/badge/Vite-8-E0A33B.svg)](https://vite.dev)
 
 **[Live demo](https://zaika.jawadiftikhar.com/)** ·
-**[Download the ZIP](https://github.com/jawadiftikhar-dev/zaika-food-magazine-template/archive/refs/heads/main.zip)** ·
-**[View on GitHub](https://github.com/jawadiftikhar-dev/zaika-food-magazine-template)**
+**[Download the ZIP](https://github.com/jawadcraft/zaika-food-magazine-template/archive/refs/heads/main.zip)** ·
+**[View on GitHub](https://github.com/jawadcraft/zaika-food-magazine-template)**
 
 ![ZA’IKA homepage](docs/screenshots/home.webp)
 
@@ -58,7 +58,7 @@ The free-template landing page:
 ## Quick start
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/zaika-food-magazine-template.git
+git clone https://github.com/jawadcraft/zaika-food-magazine-template.git
 cd zaika-food-magazine-template
 npm install
 npm run dev
@@ -80,7 +80,7 @@ entries make direct links return a 200 status instead of a GitHub Pages 404.
 
 This site is live at **https://zaika.jawadiftikhar.com/** through GitHub Pages. The custom domain
 is stored in `public/CNAME`, and a DNS `CNAME` record for `zaika` points to
-`jawadiftikhar-dev.github.io`.
+`jawadcraft.github.io`.
 
 1. Fork this repository, or create your own repository from the code.
 2. In **Settings → Pages**, choose **GitHub Actions** as the source.
