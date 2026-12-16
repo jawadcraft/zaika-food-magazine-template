@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/zaika-food-magazine-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/zaika-food-magazine-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/zaika.html](https://docs.jawadiftikhar.com/docs/zaika.html) - setup, customisation, deployment and connecting real data.
 
 A complete, open-source food magazine and restaurant website template built with **React 19,
 TypeScript and Vite**. ZA’IKA includes 67 recipes, 20 editorial stories, regional category pages,

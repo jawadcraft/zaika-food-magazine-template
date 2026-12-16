@@ -16,6 +16,7 @@ export function Footer() {
             <a href={CONTACT.hire} target="_blank" rel="noopener noreferrer">
               Hire the developer
             </a>
+                <a href="https://docs.jawadiftikhar.com/docs/zaika.html">Documentation</a>
           </div>
         </div>
       </div>
