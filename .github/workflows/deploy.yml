@@ -40,6 +40,9 @@ jobs:
         env:
           VITE_BASE: /
 
+      - name: Prerender every route to real static HTML
+        run: node scripts/prerender.mjs
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
